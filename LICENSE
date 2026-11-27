@@ -1,20 +1,22 @@
 SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 
-The apps and materials in this repository, including How Close to 100, are
-offered under the PolyForm Noncommercial License 1.0.0, reproduced in full
-below. They are source available, not open source: anyone may use, study,
+The code and materials in this repository (TCE 318P, including How Close to
+100) are offered under the PolyForm Noncommercial License 1.0.0, reproduced in
+full below. They are source available, not open source: anyone may use, study,
 change and share them for noncommercial purposes, such as personal use,
 teaching, research, and schools or other noncommercial organizations.
 Commercial use is not licensed.
 
 Earlier versions: through commit c08a3f9 (17 November 2026), this repository
-was offered under the GNU Affero General Public License v3.0 with the Commons
-Clause. Copies of those versions keep those terms. This license applies from
-the next commit on.
+was offered under the terms in its LICENSE file at the time, most recently the
+GNU Affero General Public License v3.0 with the Commons Clause. Copies of those
+versions keep those terms. This license applies from the next commit on.
 
-Third-party code: week-7-research-questions/pdf.min.js and pdf.worker.min.js
-are PDF.js 3.39.0, Copyright 2024 Mozilla Foundation, under the Apache License
-2.0 (notice at the top of each file). This license does not cover them.
+Work by others: texts, images, fonts and code by other authors that are quoted
+or included here keep their own terms. This license does not cover them.
+Included here:
+- week-7-research-questions/pdf.min.js and pdf.worker.min.js: PDF.js 3.39.0,
+  Copyright 2024 Mozilla Foundation, Apache License 2.0
 
 -------------------------------------------------------------------------------
 
