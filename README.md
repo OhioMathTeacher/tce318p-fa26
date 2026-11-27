@@ -116,8 +116,8 @@ never hosted here. There is no textbook to buy.
 
 ## License
 
-© 2026 Michael Todd Edwards. Licensed under the **GNU Affero General Public License
-v3.0 (AGPL-3.0)** with the **Commons Clause** — *source-available*: you may use,
-study, adapt, and share these apps and materials, and must keep derivatives open if
-you host them, but you may **not sell** them or sell services based on them. Full
-terms in [`LICENSE`](LICENSE).
+© 2026 Michael Todd Edwards. Licensed under the **PolyForm Noncommercial License
+1.0.0**. It is *source available*, not open source: you may use, study, adapt, and
+share these apps and materials for noncommercial purposes, including teaching and
+research, but not for commercial use. Versions through 17 November 2026 were under
+AGPL-3.0 with the Commons Clause. Full terms in [`LICENSE`](LICENSE).
